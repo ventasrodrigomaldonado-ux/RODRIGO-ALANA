@@ -336,6 +336,25 @@ margin-bottom:12px;
 .lanzamiento-48 h2{
 margin-bottom:12px;
 }
+.lanzamiento-48 .launch-gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:14px;
+margin:25px auto;
+}
+.lanzamiento-48 .launch-gallery img{
+display:none;
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:16px;
+border:1px solid rgba(212,175,55,.4);
+box-shadow:0 12px 30px rgba(0,0,0,.35);
+cursor:pointer;
+}
+.lanzamiento-48 .launch-gallery img.loaded{
+display:block;
+}
 .lanzamiento-48 .launch-price{
 color:#fff;
 font-size:clamp(30px,5vw,46px);
@@ -384,6 +403,14 @@ padding:25px 18px;
 <p class="launch-kicker">Nuevo producto · Lanzamiento comercial</p>
 <h2>Departamento de 48 m²</h2>
 <p>1 recámara · Terraza</p>
+<div class="launch-gallery" aria-label="Galería del departamento de 48 metros cuadrados">
+<img src="departamento-48m2-01.jpg" alt="Render del departamento de 48 m²" onclick="abrirModal(this.src)" onload="this.classList.add('loaded')" onerror="this.remove()">
+<img src="departamento-48m2-02.jpg" alt="Vista adicional del departamento de 48 m²" onclick="abrirModal(this.src)" onload="this.classList.add('loaded')" onerror="this.remove()">
+<img src="departamento-48m2-03.jpg" alt="Vista adicional del departamento de 48 m²" onclick="abrirModal(this.src)" onload="this.classList.add('loaded')" onerror="this.remove()">
+<img src="departamento-48m2-04.jpg" alt="Vista adicional del departamento de 48 m²" onclick="abrirModal(this.src)" onload="this.classList.add('loaded')" onerror="this.remove()">
+<img src="departamento-48m2-05.jpg" alt="Vista adicional del departamento de 48 m²" onclick="abrirModal(this.src)" onload="this.classList.add('loaded')" onerror="this.remove()">
+<img src="departamento-48m2-06.jpg" alt="Vista adicional del departamento de 48 m²" onclick="abrirModal(this.src)" onload="this.classList.add('loaded')" onerror="this.remove()">
+</div>
 <p class="launch-price">Desde $2,984,000 MXN</p>
 <div class="launch-facts">
 <div class="launch-fact"><strong>48 m²</strong>Superficie anunciada</div>
